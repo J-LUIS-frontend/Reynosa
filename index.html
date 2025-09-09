@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Para Ella 🌹</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="flor-container" onclick="mostrarFirma()">
+        <!-- Flor SVG más detallada -->
+        <svg class="flor" viewBox="0 0 200 200">
+            <defs>
+                <radialGradient id="petalGradient" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#ff4d4d" />
+                    <stop offset="100%" stop-color="#990000" />
+                </radialGradient>
+            </defs>
+            <g transform="translate(100,100)">
+                <g transform="rotate(0)">
+                    <ellipse rx="20" ry="60" fill="url(#petalGradient)" />
+                </g>
+                <g transform="rotate(45)">
+                    <ellipse rx="20" ry="60" fill="url(#petalGradient)" />
+                </g>
+                <g transform="rotate(90)">
+                    <ellipse rx="20" ry="60" fill="url(#petalGradient)" />
+                </g>
+                <g transform="rotate(135)">
+                    <ellipse rx="20" ry="60" fill="url(#petalGradient)" />
+                </g>
+                <g transform="rotate(180)">
+                    <ellipse rx="20" ry="60" fill="url(#petalGradient)" />
+                </g>
+                <g transform="rotate(225)">
+                    <ellipse rx="20" ry="60" fill="url(#petalGradient)" />
+                </g>
+                <g transform="rotate(270)">
+                    <ellipse rx="20" ry="60" fill="url(#petalGradient)" />
+                </g>
+                <g transform="rotate(315)">
+                    <ellipse rx="20" ry="60" fill="url(#petalGradient)" />
+                </g>
+            </g>
+            <circle cx="100" cy="100" r="15" fill="gold" />
+        </svg>
+    </div>
+
+    <div class="poema" id="poema">
+        <h2>Para la chica de los lentes y sonrisa bonita</h2>
+        <p>
+            Hay algo en tu forma de mirar,<br>
+            como si el mundo se volviera más claro.<br>
+            Y esa sonrisa, discreta y sincera,<br>
+            tiene el poder de cambiar cualquier día.<br><br>
+
+            No sé si lo has notado,<br>
+            pero tu presencia deja huellas suaves.<br>
+            Como una flor que no presume,<br>
+            pero embellece todo a su alrededor.<br><br>
+
+            Este pequeño gesto no busca impresionar,<br>
+            solo compartir lo que inspira tu manera de ser.<br>
+            Porque a veces, conocer a alguien<br>
+            ya es motivo suficiente para escribir.
+        </p>
+    </div>
+
+    <div id="firma" class="firma">Atentamente, CheLuis</div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
